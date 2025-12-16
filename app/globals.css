@@ -1,26 +1,53 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  /* Dark mode colors */
+  --background: #0a0a0a;
+  --foreground: #ededed;
+  --primary: #2196f3;
+  --primary-dark: #1565c0;
+  --primary-light: #64b5f6;
+  --bg-main: #0f0f0f;
+  --surface: #1a1a1a;
+  --surface-hover: #252525;
+  --text-primary: #f3f4f6;
+  --text-secondary: #9ca3af;
+  --divider: #2a2a2a;
+  --primary-green: #4CAF50;
+  --primary-green-dark: #388e3c;
+  --primary-green-light: #66bb6a;
+  --border-color: #2a2a2a;
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+  --font-body: var(--font-manrope);
+  --font-heading: var(--font-geist);
+  --font-mono: var(--font-jetbrains-mono);
+  
+  /* Color utilities */
+  --color-primary: var(--primary);
+  --color-primary-dark: var(--primary-dark);
+  --color-primary-light: var(--primary-light);
+  --color-primary-green: var(--primary-green);
+  --color-primary-green-dark: var(--primary-green-dark);
+  --color-primary-green-light: var(--primary-green-light);
+  --color-primary-bg: var(--bg-main);
+  --color-surface: var(--surface);
+  --color-surface-hover: var(--surface-hover);
+  --color-text-primary: var(--text-primary);
+  --color-text-secondary: var(--text-secondary);
+  --color-divider: var(--divider);
+  --color-border: var(--border-color);
 }
 
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-sans);
+}
+
+* {
+  scroll-behavior: smooth;
 }
